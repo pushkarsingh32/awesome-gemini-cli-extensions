@@ -165,6 +165,7 @@
 - [ArabyHost](https://github.com/arabyhost/arabyhost-mcp) - Four website skills that work on any cPanel host (fix a broken site, put a project online, keep email out of spam, check before launch), plus the remote MCP server for ArabyHost hosting accounts. OAuth sign-in with `/mcp auth arabyhost`; you choose the site it can reach and whether it may only read. ArabyHost is a paid service. Install: `gemini extensions install https://github.com/arabyhost/arabyhost-mcp`.
 - [ArabyHost Domains](https://github.com/arabyhost/arabyhost-domains-mcp) - Check whether a domain name is free and what it costs in Egyptian pounds, Saudi riyals or US dollars. Read-only remote MCP server, no account and no key. Install: `gemini extensions install https://github.com/arabyhost/arabyhost-domains-mcp`.
 - [ArabyBot](https://github.com/arabybot/arabybot-mcp) - Two WhatsApp Business skills: write a message template that Meta accepts, and send notifications and one-time codes from your own code through the ArabyBot API (paid service). Install: `gemini extensions install https://github.com/arabybot/arabybot-mcp`.
+- [ScrapingRabbit](https://github.com/scrapingrabbit/scrapingrabbit-mcp) - Get public web data in Gemini CLI: YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google Maps, App Store and SEO data as JSON. Three tools find, describe and call 170+ read-only endpoints. Install: `gemini extensions install https://github.com/scrapingrabbit/scrapingrabbit-mcp`. Needs an API key; a new account gets 1,000 free credits, no card.
 
 ## Utilities
 
